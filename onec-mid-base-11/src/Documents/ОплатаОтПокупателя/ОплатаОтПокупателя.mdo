@@ -210,7 +210,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="355c9c1c-1577-4628-8b53-9e7934bffc9d">
-    <name>КонтактноеЛицо</name>
+    <name>ДУ_КонтактноеЛицо</name>
     <synonym>
       <key>ru</key>
       <value>Контактное лицо</value>
